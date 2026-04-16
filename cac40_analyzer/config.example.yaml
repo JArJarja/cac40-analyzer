@@ -1,0 +1,7 @@
+timezone: Europe/Paris
+symbol: CAC40
+data_provider: csv
+csv_path: data/sample_px1_1min.csv
+fee_bps: 1.0
+slippage_bps: 1.0
+max_hold_bars: 60
